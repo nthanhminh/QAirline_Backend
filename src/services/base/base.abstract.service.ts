@@ -30,6 +30,7 @@ export abstract class BaseServiceAbstract<T extends BaseEntity>
         return await this.repository.findOneById(id, options);
     }
 
+    // find one by condition
     async findOneByCondition(filter: FindOptionsWhere<T>, options?: object): Promise<T | null> {
         return await this.repository.findOneByCondition(filter as any, options);
     }
